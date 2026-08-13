@@ -1,1 +1,5 @@
-Cariñito, esposa mia, eres la dueña, de mi destino
+Cariñito, esposa mía
+Estrellita de mi destino
+Sigue iluminando mi camino
+Pa′ que nuestro amor tan lindo
+Siga siendo más dichoso
